@@ -1,0 +1,1 @@
+One staged row, one committed delivery, zero partial rows after failure.
